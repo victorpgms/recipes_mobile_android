@@ -1,5 +1,6 @@
 package br.com.fiap.recipes
 
+import android.content.res.Configuration
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -23,17 +24,20 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import br.com.fiap.recipes.ui.theme.RecipesTheme
+import br.com.fiap.recipes.ui.theme.poppinsFamily
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -41,6 +45,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             RecipesTheme {
+                InitialScream()
 
             }
         }
@@ -52,6 +57,9 @@ fun InitialScream(){
     Box(
         modifier = Modifier
             .fillMaxSize()
+            .background(
+                color = MaterialTheme.colorScheme.background
+            )
     ){
 
         Card(
@@ -63,7 +71,7 @@ fun InitialScream(){
                 bottomStart = 85.dp
             ),
             colors = CardDefaults
-                .cardColors(containerColor = Color(0xFFED1459))
+                .cardColors(containerColor = MaterialTheme.colorScheme.primary)
         ) {}
         Card(
             modifier = Modifier
@@ -74,7 +82,7 @@ fun InitialScream(){
                 topEnd = 85.dp
             ),
             colors = CardDefaults
-                .cardColors(containerColor = Color(0xFFED1459))
+                .cardColors(containerColor = MaterialTheme.colorScheme.primary)
         ) {}
 
         Column(
@@ -105,15 +113,18 @@ fun InitialScream(){
                 Text(
                     text = "UNLIMITED PREMIUM RECIPES",
                     fontSize = 16.sp,
-                    color = Color(0xFF868080),
+                    color = MaterialTheme.colorScheme.secondary,
+                    fontFamily = poppinsFamily,
                     fontWeight = FontWeight.Bold
 
-                )
+
+                    )
                 Text(
                     text = "Start Cooking",
                     fontSize = 64.sp,
                     lineHeight = 64.sp,
-                    color = Color(0xFFED1459),
+                    color = MaterialTheme.colorScheme.primary,
+                    fontFamily = poppinsFamily,
                     fontWeight = FontWeight.Bold,
                     modifier = Modifier.padding(top = 8.dp, bottom = 16.dp)
                 )
@@ -123,15 +134,15 @@ fun InitialScream(){
                         onClick = {},
                         colors = ButtonDefaults
                             .buttonColors(
-                                containerColor = Color(0xFFED1459)
+                                containerColor = MaterialTheme.colorScheme.primary
                             ),
-                        border = BorderStroke(1.dp, Color(0xFFFFC107)),
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.tertiary),
                         modifier = Modifier
                             .size(128.dp, 48.dp)
                     ) {
                         Text(
                             text = "Login",
-                            color = Color(0xFFFFFFFF),
+                            color = MaterialTheme.colorScheme.onPrimary,
                             fontSize = 16.sp,
                             fontWeight = FontWeight.Bold
                         )
@@ -143,16 +154,16 @@ fun InitialScream(){
                         onClick = {},
                         colors = ButtonDefaults
                             .buttonColors(
-                                containerColor = Color(0xFFFFC107)
+                                containerColor = MaterialTheme.colorScheme.tertiary
                             ),
-                        border = BorderStroke(1.dp, Color(0xFFED1459)),
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary),
                         modifier = Modifier
                             .width(128.dp)
                             .height(48.dp)
                     ) {
                         Text(
                             text = "Sign Up",
-                            color = Color(0xFFED1459),
+                            color = MaterialTheme.colorScheme.onTertiary,
                             fontSize = 16.sp,
                             fontWeight = FontWeight.Bold
                         )
@@ -171,7 +182,13 @@ fun InitialScream(){
 }
 
 @Composable
-@Preview(showBackground = true, showSystemUi = true)
+@Preview(
+
+    showBackground = true,
+    showSystemUi = true,
+    uiMode = Configuration.UI_MODE_NIGHT_YES
+    )
+
 fun InitialScreamPreview(){
     RecipesTheme() {
         InitialScream()
