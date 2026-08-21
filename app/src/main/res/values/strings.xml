@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">Recipes</string>
+    <string name="app_title">Start Cooking</string>
+    <string name="unlimited_recipes">UNLIMITED PREMIUM RECIPES</string>
+    <string name="button_login">Login</string>
+    <string name="button_signup">Sing Up</string>
 </resources>

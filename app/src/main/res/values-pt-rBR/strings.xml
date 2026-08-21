@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Recipes</string>
+    <string name="app_title">Bora Cozinhar!</string>
+    <string name="unlimited_recipes">RECEITAS PREMIUM ILIMITADA</string>
+    <string name="button_login">Login</string>
+    <string name="button_signup">Cadastrar</string>
+</resources>

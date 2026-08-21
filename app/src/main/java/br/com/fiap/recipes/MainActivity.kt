@@ -31,6 +31,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
@@ -111,22 +112,19 @@ fun InitialScream(){
                     //.background(color = Color.White)
             ) {
                 Text(
-                    text = "UNLIMITED PREMIUM RECIPES",
-                    fontSize = 16.sp,
+                    text = stringResource(R.string.unlimited_recipes),
                     color = MaterialTheme.colorScheme.secondary,
-                    fontFamily = poppinsFamily,
-                    fontWeight = FontWeight.Bold
+                    style = MaterialTheme.typography.titleSmall
+
 
 
                     )
                 Text(
-                    text = "Start Cooking",
-                    fontSize = 64.sp,
-                    lineHeight = 64.sp,
+                    text = stringResource(R.string.app_title),
                     color = MaterialTheme.colorScheme.primary,
-                    fontFamily = poppinsFamily,
-                    fontWeight = FontWeight.Bold,
+                    style = MaterialTheme.typography.displayLarge,
                     modifier = Modifier.padding(top = 8.dp, bottom = 16.dp)
+
                 )
 
                 Row() {
@@ -141,7 +139,7 @@ fun InitialScream(){
                             .size(128.dp, 48.dp)
                     ) {
                         Text(
-                            text = "Login",
+                            text = stringResource(R.string.button_login),
                             color = MaterialTheme.colorScheme.onPrimary,
                             fontSize = 16.sp,
                             fontWeight = FontWeight.Bold
@@ -162,7 +160,7 @@ fun InitialScream(){
                             .height(48.dp)
                     ) {
                         Text(
-                            text = "Sign Up",
+                            text = stringResource(R.string.button_signup),
                             color = MaterialTheme.colorScheme.onTertiary,
                             fontSize = 16.sp,
                             fontWeight = FontWeight.Bold
@@ -186,7 +184,7 @@ fun InitialScream(){
 
     showBackground = true,
     showSystemUi = true,
-    uiMode = Configuration.UI_MODE_NIGHT_YES
+    uiMode = Configuration.UI_MODE_NIGHT_NO
     )
 
 fun InitialScreamPreview(){
