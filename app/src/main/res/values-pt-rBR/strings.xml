@@ -5,4 +5,8 @@
     <string name="unlimited_recipes">RECEITAS PREMIUM ILIMITADA</string>
     <string name="button_login">Login</string>
     <string name="button_signup">Cadastrar</string>
+    <string name="sing_up">Registrar-se</string>
+    <string name="create_a_new_accont">Criar nova conta</string>
+    <string name="user_image">Imagem do usuário</string>
+    <string name="camera_icon">Camera icon</string>
 </resources>
