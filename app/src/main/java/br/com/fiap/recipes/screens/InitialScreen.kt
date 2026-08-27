@@ -144,7 +144,7 @@ fun InitialScream(){
 
     showBackground = true,
     showSystemUi = true,
-    uiMode = Configuration.UI_MODE_NIGHT_YES
+    uiMode = Configuration.UI_MODE_NIGHT_NO
 )
 
 fun InitialScreamPreview(){
